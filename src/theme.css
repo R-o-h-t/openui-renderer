@@ -1,0 +1,80 @@
+.openui-renderer {
+  --openui-background: var(--background-primary);
+  --openui-foreground: var(--background-secondary);
+  --openui-popover-background: var(--background-primary);
+  --openui-sunk: var(--background-secondary);
+  --openui-sunk-deep: var(--background-modifier-hover);
+  --openui-highlight: var(--background-modifier-hover);
+  --openui-highlight-strong: var(--background-modifier-hover);
+  --openui-text-neutral-primary: var(--text-normal);
+  --openui-text-neutral-secondary: var(--text-muted);
+  --openui-text-neutral-tertiary: var(--text-faint);
+  --openui-text-neutral-link: var(--link-color);
+  --openui-text-brand: var(--text-accent);
+  --openui-text-accent-primary: var(--text-on-accent);
+  --openui-text-danger-primary: var(--text-error);
+  --openui-border-default: var(--background-modifier-border);
+  --openui-border-interactive: var(--background-modifier-border);
+  --openui-border-interactive-emphasis: var(--background-modifier-border-hover);
+  --openui-border-interactive-selected: var(--interactive-accent);
+  --openui-border-accent: var(--interactive-accent);
+  --openui-interactive-accent-default: var(--interactive-accent);
+  --openui-interactive-accent-hover: var(--interactive-accent-hover);
+  --openui-interactive-accent-pressed: var(--interactive-accent-hover);
+  --openui-font-body: var(--font-text);
+  --openui-font-heading: var(--font-text);
+  --openui-font-label: var(--font-interface);
+  --openui-font-code: var(--font-monospace);
+  max-inline-size: 100%;
+  min-inline-size: 0;
+  color: var(--text-normal);
+}
+
+.openui-renderer-surface,
+.openui-renderer-field,
+.openui-renderer [role="form"] {
+  max-inline-size: 100%;
+  min-inline-size: 0;
+}
+
+.openui-renderer .openui-input,
+.openui-renderer .openui-textarea,
+.openui-renderer button[role="combobox"] {
+  width: 100%;
+  max-inline-size: 100%;
+}
+
+.openui-renderer [aria-invalid="true"] {
+  border-color: var(--text-error);
+}
+
+.openui-renderer .openui-table-container {
+  max-inline-size: 100%;
+  overflow: auto;
+}
+
+.openui-renderer :is(button, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+.openui-renderer .openui-renderer-status,
+.openui-renderer .openui-renderer-errors {
+  margin-block: var(--size-4-3);
+  color: var(--text-muted);
+}
+
+.openui-renderer .openui-renderer-errors,
+.openui-renderer .openui-renderer-status[data-status="error"] {
+  color: var(--text-error);
+  overflow-wrap: anywhere;
+}
+
+.openui-renderer .openui-renderer-errors ul {
+  margin-block: var(--size-4-1) 0;
+}
+
+.is-mobile .openui-renderer :is(.openui-input, .openui-textarea, .openui-button-base, button[role="combobox"]) {
+  font-size: max(16px, 1em);
+  min-height: 44px;
+}
